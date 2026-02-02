@@ -10,6 +10,45 @@
     <script src="./dist/index.js" defer></script>
 </head>
 <body>
-    <h1 id="titulo">Bem-vindo à Hellu</h1>
+    <header class="header">
+        <div class="logo">HELLU</div>
+        <nav class="nav">
+            <a href="#">NOVIDADES</a>
+            <a href="#">ROUPAS</a>
+            <a href="#">2026</a>
+        </nav>
+        <div class="icons">
+      <button>❤️</button>
+      <button>❤️</button>
+      <button>❤️</button>
+      <button id="cart-button">👜<span id="cart-count">0</span></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+  <section class="hero">
+    <h1>VESTUARIO 2026</h1>
+    <p>Descubra as últimas tendências em moda feminina</p>
+    <button>Ver Coleção Completa</button>
+  </section>
+
+  <!-- Products Grid -->
+  <section class="products">
+    <h2>Produtos em Destaque</h2>
+    <div class="product-grid" id="product-grid">
+      <!-- Produtos vão ser adicionados pelo JavaScript -->
+    </div>
+  </section>
+
+  <div class="image-modal" id="image-modal">
+  <span class="close-modal" id="close-modal">&times;</span>
+  <img class="modal-image" id="modal-image">
+</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Elle Boutique. Todos os direitos reservados.</p>
+  </footer>
+
 </body>
 </html>
